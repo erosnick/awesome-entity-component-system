@@ -221,7 +221,7 @@ _Articles and blog posts about ECS and data-oriented design._
 * [Systems Interaction in Entity-Component-System (events)](https://medium.com/@ben.rasooli/systems-interaction-in-entity-component-system-events-4a050153c8ac)
 * [Overview of ECS variants & definitions](https://gist.github.com/LearnCocos2D/77f0ced228292676689f)
 * [Understand data-oriented design](https://learn.unity.com/tutorial/part-1-understand-data-oriented-design)
-* [Unity ECS series](https://gametorrahod.com/tag/unity-dots/)
+* [Unity ECS series](http://web.archive.org/web/20260811090616/https://gametorrahod.com/tag/unity-dots/)
 * [Seba's Lab](https://www.sebaslab.com/)
 * [WickedEngine's ECS implementation](https://web.archive.org/web/20240531144559/https://wickedengine.net/2019/09/entity-component-system/)
 
